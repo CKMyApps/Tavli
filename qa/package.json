@@ -1,0 +1,13 @@
+{
+  "name": "tavli-two-player-qa",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=20"},
+  "scripts": {
+    "test": "node --experimental-vm-modules test-two-player.mjs --vm",
+    "test:browser": "node test-two-player.mjs --browser",
+    "install:browser": "playwright install chromium"
+  },
+  "devDependencies": {"playwright": "1.62.1"}
+}

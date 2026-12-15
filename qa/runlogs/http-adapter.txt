@@ -1,0 +1,1 @@
+PASS local HTTP adapter: config, create, join, authenticated GET

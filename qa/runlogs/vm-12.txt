@@ -1,0 +1,12 @@
+Tavli 0.1.5 two-player QA | mode=vm
+PASS 01 EN + EL: three real local saves per player; no room API requests
+PASS 02 Create room, invitation link, host seat, roll blocked while waiting
+PASS 03 Invitation opens guest join; distinct seats/tokens, both boards synchronized
+PASS 04 Online Save/Undo hidden; only correct player can roll
+PASS 05 Real roll + legal checker move, revision increases and both boards agree
+PASS 06 Both players reload independently; URL prefill, original seat/token, state and revision retained
+PASS 07 Temporary network loss, failed poll, opponent moves, automatic catch-up without losing seat
+PASS 08 End turn and second player rolls/moves after reconnect; no duplicate or reset
+PASS 09 All six saved slots byte-identical and loadable after online play; no API calls on load
+PASS 10 No uncaught application errors
+RESULT: 10 scenario checkpoints passed in 0.18 s

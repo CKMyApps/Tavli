@@ -1,0 +1,1 @@
+10 complete random games: checker conservation and scoring passed

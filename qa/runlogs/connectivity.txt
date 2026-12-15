@@ -1,0 +1,4 @@
+Read-only HEAD connectivity probes, 2026-12-15:
+https://ckmyapps.github.io/Tavli/ — connection timed out (5 seconds)
+https://ckmyapps-tavli-rooms.chriskazan171717.chatgpt.site/api/room/000000000000 — connection timed out (5 seconds)
+No live room creation attempted. These results describe this environment only.

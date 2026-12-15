@@ -1,0 +1,11 @@
+Tavli 0.1.5 two-player QA | mode=browser
+FAIL [startup]: browserType.launch: Executable doesn't exist at [Playwright cache]/chromium_headless_shell-1234/chrome-headless-shell-linux64/chrome-headless-shell
+╔════════════════════════════════════════════════════════════╗
+║ Looks like Playwright was just installed or updated.       ║
+║ Please run the following command to download new browsers: ║
+║                                                            ║
+║     npx playwright install                                 ║
+║                                                            ║
+║ <3 Playwright Team                                         ║
+╚════════════════════════════════════════════════════════════╝
+RESULT: 0 checkpoints passed before failure

@@ -1,0 +1,7 @@
+Tavli 0.1.5 two-player QA | mode=vm
+PASS 01 EN + EL: three real local saves per player; no room API requests
+PASS 02 Create room, invitation link, host seat, roll blocked while waiting
+PASS 03 Invitation opens guest join; distinct seats/tokens, both boards synchronized
+PASS 04 Online Save/Undo hidden; only correct player can roll
+FAIL [first roll and move]: after online move A: saved slot bytes changed
+RESULT: 4 checkpoints passed before failure

@@ -1,0 +1,11 @@
+Git blob verification (source read at pinned commit)
+b9b0a30f62da48a9603800db5e6ccd996f7f09bb  README.md
+040e6db52e0aab0c2ac24620e79db0582a991277  test-online.mjs
+24e6fc497e4a72f6cf2e5b05d08160b137fec3f3  test.mjs
+0abe7700e28690030985aa6e3f80e62db7cb2e8f  app.mjs
+8fa163f91dde8e3ab9222436d3f34c2c8134c57a  engine.mjs
+25d50fe4b8aee0e2d4c1f6422fa1a75e7031cdff  online-room.mjs
+9c632c1f6d6d9fb98daf6266c24979d24ac5a902  config.mjs
+d34202ea2bdefda88b5119f77ea3f1f8d6194dc0  index.html
+2b2bcf030a18eca7e1702e37523abe5be489b4ae  worker/index.mjs
+41952dfe1169a76696bb9e5b9cab8325239746fb  sw.js

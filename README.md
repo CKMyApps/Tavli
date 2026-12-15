@@ -27,3 +27,21 @@ Online → Δημιουργία δωματίου → Αντιγραφή πρόσ
 
 ## Build 0.1.5
 Replace Coming Soon with the released Mobile Tavli App Store link in both languages and refresh the PWA cache.
+
+### Two-player regression QA
+The reusable suite in [qa/](qa/) exercises invitation, joining, game actions,
+refresh/rejoin, polling recovery and isolation of the three local saves in
+English and Greek. It does not change the game or deploy a backend.
+
+```sh
+node test-online.mjs
+node test.mjs
+node --experimental-vm-modules qa/test-two-player.mjs --vm
+```
+
+For actual browser testing, install Playwright from `qa/` and use
+`--browser` (local standalone Worker) or the explicit `--live` mode
+(published service; creates a disposable test room). See
+[QA instructions / Οδηγίες QA](qa/README-QA.md) and
+[test results](qa/TEST-RESULTS.md). The local VM checks passed; real
+browser, production service and PWA verification remain pending.

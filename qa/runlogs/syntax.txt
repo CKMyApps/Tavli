@@ -1,0 +1,4 @@
+PASS syntax: driver-browser.mjs
+PASS syntax: driver-vm.mjs
+PASS syntax: local-worker.mjs
+PASS syntax: test-two-player.mjs
