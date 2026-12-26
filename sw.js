@@ -1,4 +1,4 @@
-const CACHE='tavli-web-015';
+const CACHE='tavli-web-015-pwa-id';
 const files=['./','index.html','style.css?v=014','app.mjs?v=015','engine.mjs','config.mjs?v=014','online-room.mjs?v=014','manifest.webmanifest','assets/background.jpg','assets/icon.png','assets/icon-192.png','assets/icon-512.png','assets/icon-180.png','assets/favicon.ico','assets/donate-qr.png'];
 const shell=new Set(files.map(p=>new URL(p,self.registration.scope).href));
 self.addEventListener('install',e=>e.waitUntil(caches.open(CACHE).then(c=>c.addAll(files.map(p=>new Request(new URL(p,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
